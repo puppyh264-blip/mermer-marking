@@ -1,0 +1,8 @@
+{
+  "name": "Mermer - 情侣调侃空间",
+  "description": "一个专为情侣设计的私密趣味记录与调侃平台，让生活中的每一笔账都有迹可循。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
